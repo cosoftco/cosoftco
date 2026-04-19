@@ -1,0 +1,6 @@
+{
+  "name": "Beam Analysis Tool",
+  "description": "Calculate support reactions and visualize Shear Force (SFD) and Bending Moment (BMD) diagrams for simply supported beams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
